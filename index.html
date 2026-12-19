@@ -3,8 +3,36 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mexiko — Kartaška igra</title>
-<meta name="description" content="Mexiko — kartaška igra za Android. Igraj, licitiraj, biraj adut i osvoji partiju.">
+<title>Meksiko — Kartaška igra (Mexiko)</title>
+<meta name="description" content="Igraj Meksiko (Mexiko), tradicionalnu kartašku igru za 3 igrača sa mađarskim špilom od 32 karte za Android. Licitiraj, biraj adut i osvoji partiju.">
+<meta property="og:site_name" content="Meksiko — Kartaška igra">
+<meta property="og:title" content="Meksiko — Kartaška igra (Mexiko)">
+<meta property="og:description" content="Tradicionalna kartaška igra za 3 igrača sa mađarskim špilom od 32 karte — online sa prijateljima ili protiv botova.">
+<meta property="og:image" content="https://github.io">
+<meta property="og:url" content="https://sasagplay.github.io/Meksiko-sajt/">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Meksiko — Kartaška igra",
+    "alternateName": ["Mexiko — Kartaška igra", "Mexico kartaška igra"],
+    "url": "https://sasagplay.github.io/Meksiko-sajt/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Meksiko — Kartaška igra (Mexiko)",
+    "operatingSystem": "Android",
+    "applicationCategory": "GameApplication",
+    "installUrl": "https://google.com",
+    "url": "https://sasagplay.github.io/Meksiko-sajt/"
+  }
+]
+</script>
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{
@@ -19,7 +47,7 @@ nav{
   padding:14px 6%;
   display:flex;justify-content:space-between;align-items:center
 }
-.brand{font-weight:900;letter-spacing:3px;color:#d8b84c;font-size:24px}
+.brand{font-weight:900;letter-spacing:2px;color:#d8b84c;font-size:22px}
 nav a{color:#fff;text-decoration:none;margin-left:22px;font-weight:700}
 .hero{min-height:auto;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px 20px}
 .hero-inner{max-width:950px}
@@ -29,8 +57,8 @@ nav a{color:#fff;text-decoration:none;margin-left:22px;font-weight:700}
   display:flex;align-items:center;justify-content:center;
   color:#d8b84c;font-weight:700
 }
-h1{font-size:clamp(52px,12vw,110px);line-height:.9;color:#e3c75d;letter-spacing:8px}
-.subtitle{font-size:clamp(19px,3vw,28px);margin:22px auto 32px;max-width:700px;color:#e8eee9}
+h1{font-size:clamp(32px,6vw,64px);line-height:1.1;color:#e3c75d;letter-spacing:2px}
+.subtitle{font-size:clamp(19px,3vw,26px);margin:22px auto 32px;max-width:740px;color:#e8eee9}
 .btn{
   display:inline-block;background:#d8b84c;color:#10140e;
   padding:16px 30px;border-radius:12px;text-decoration:none;
@@ -70,7 +98,7 @@ footer{text-align:center;padding:30px;color:#9ca9a1;border-top:1px solid rgba(25
 <body>
 
 <nav>
-  <div class="brand">MEXIKO</div>
+  <div class="brand">MEKSIKO</div>
   <div>
     <a href="#igra">Igra</a>
     <a href="#slike">Slike</a>
@@ -80,10 +108,10 @@ footer{text-align:center;padding:30px;color:#9ca9a1;border-top:1px solid rgba(25
 
 <header class="hero">
   <div class="hero-inner">
-    <img src="slike/logo.png" alt="Mexiko logo" style="width:150px;height:150px;object-fit:contain;margin:0 auto 25px;">
-    <h1>MEXIKO</h1>
-    <p class="subtitle">Tradicionalna kartaška igra na tvom telefonu.</p>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.mexico.cards" target="_blank" rel="noopener">
+    <img src="slike/logo.png" alt="Meksiko (Mexiko) kartaška igra logo" style="width:150px;height:150px;object-fit:contain;margin:0 auto 25px;">
+    <h1>Meksiko — Kartaška igra</h1>
+    <p class="subtitle">Tradicionalna kartaška igra Meksiko (Mexiko) za 3 igrača sa mađarskim špilom od 32 karte — online sa prijateljima ili protiv botova.</p>
+    <a class="btn" href="https://google.com" target="_blank" rel="noopener">
       📲 PREUZMI NA GOOGLE PLAY
     </a>
   </div>
@@ -91,50 +119,48 @@ footer{text-align:center;padding:30px;color:#9ca9a1;border-top:1px solid rgba(25
 
 <section id="slike">
   <h2>Pogledaj igru</h2>
- <div class="gallery">
-  <div class="shot">
-    <img src="slike/meni.jpg" alt="Meni igre">
+  <div class="gallery">
+    <div class="shot">
+      <img src="slike/meni.jpg" alt="Meni kartaške igre Meksiko (Mexiko) na Android telefonu">
+    </div>
+    <div class="shot">
+      <img src="slike/igra.jpg" alt="Partija igre Meksiko (Mexiko) sa mađarskim kartama">
+    </div>
+    <div class="shot">
+      <img src="slike/postolje.jpg" alt="Mesečno pobedničko postolje u igri Meksiko">
+    </div>
   </div>
-
-  <div class="shot">
-    <img src="slike/igra.jpg" alt="Igra Mexiko">
-  </div>
-
-  <div class="shot">
-    <img src="slike/postolje.jpg" alt="Pobedničko postolje">
-  </div>
-</div>
 </section>
 
 <section id="igra">
-  <h2>Zašto baš Mexiko?</h2>
+  <h2>Zašto baš Meksiko (Mexiko)?</h2>
   <div class="features">
-    <div class="card"><div class="icon">🃏</div><h3>Tradicionalne karte</h3><p>Igra sa poznatim mađarskim špilom od 32 karte.</p></div>
-    <div class="card"><div class="icon">🏆</div><h3>Osvoji partiju</h3><p>Licitiraj pametno, osvajaj štihove i sakupi najviše poena.</p></div>
-    <div class="card"><div class="icon">🔥</div><h3>Mexiko</h3><p>Usudi se da licitiraš Mexiko i osvojiš svih deset štihova.</p></div>
+    <div class="card"><div class="icon">🃏</div><h3>Tradicionalne karte</h3><p>Igra za 3 igrača sa mađarskim špilom od 32 karte (žir, list, bundeva, srce), kroz 9 deljenja po 10 karata.</p></div>
+    <div class="card"><div class="icon">🏆</div><h3>Osvoji partiju</h3><p>Licitiraj od 5 naviše, izaberi adut, osvajaj štihove i bori se za mesto na mesečnom pobedničkom postolju.</p></div>
+    <div class="card"><div class="icon">🔥</div><h3>Meksiko (Mexiko)</h3><p>Usudi se da licitiraš Meksiko i osvojiš svih deset štihova protiv prijatelja online ili pametnih botova.</p></div>
   </div>
 </section>
 
 <section id="pravila">
   <h2>Kako se igra?</h2>
   <div class="steps">
-    <div class="step"><div class="num">1</div><p>Podeli karte</p></div>
-    <div class="step"><div class="num">2</div><p>Licitiraj</p></div>
-    <div class="step"><div class="num">3</div><p>Izaberi adut</p></div>
-    <div class="step"><div class="num">4</div><p>Osvoji štihove</p></div>
-    <div class="step"><div class="num">5</div><p>Osvoji partiju</p></div>
+    <div class="step"><div class="num">1</div><p>Podeli po 10 karata svakom od 3 igrača</p></div>
+    <div class="step"><div class="num">2</div><p>Licitiraj od 5 naviše</p></div>
+    <div class="step"><div class="num">3</div><p>Pobednik licitacije bira adut</p></div>
+    <div class="step"><div class="num">4</div><p>Prati boju ili seci adutom i osvajaj štihove</p></div>
+    <div class="step"><div class="num">5</div><p>Sakupi najviše poena kroz 9 deljenja</p></div>
   </div>
 </section>
 
 <div class="cta">
   <h2>Spreman za partiju?</h2>
-  <a class="btn" href="https://play.google.com/store/apps/details?id=com.mexico.cards" target="_blank" rel="noopener">
-    🎴 IGRAJ MEXIKO
+  <a class="btn" href="https://google.com" target="_blank" rel="noopener">
+    🎴 IGRAJ MEKSIKO
   </a>
 </div>
 
 <footer>
-  © 2026 Mexiko — Kartaška igra
+  © 2026 Meksiko — Kartaška igra (Mexiko)
 </footer>
 
 </body>
